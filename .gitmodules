@@ -1627,6 +1627,9 @@
 [submodule "vendor/grammars/vscode-ocaml-platform"]
 	path = vendor/grammars/vscode-ocaml-platform
 	url = https://github.com/ocamllabs/vscode-ocaml-platform.git
+[submodule "vendor/grammars/vscode-omega"]
+	path = vendor/grammars/vscode-omega
+	url = https://github.com/drakestapleton/vscode-omega
 [submodule "vendor/grammars/vscode-opa"]
 	path = vendor/grammars/vscode-opa
 	url = https://github.com/open-policy-agent/vscode-opa.git

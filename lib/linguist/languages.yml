@@ -5777,6 +5777,14 @@ Odin:
   tm_scope: source.odin
   ace_mode: odin
   language_id: 889244082
+Omega:
+  type: programming
+  color: "#2563eb"
+  extensions:
+  - ".om"
+  tm_scope: source.omega
+  ace_mode: text
+  language_id: 606146971
 Omgrofl:
   type: programming
   extensions:

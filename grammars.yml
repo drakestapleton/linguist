@@ -1483,6 +1483,8 @@ vendor/grammars/vscode-ocaml-platform:
 - source.ocaml.opam
 - source.ocaml.opam-install
 - source.reason
+vendor/grammars/vscode-omega:
+- source.omega
 vendor/grammars/vscode-opa:
 - markdown.rego.codeblock
 - source.rego
